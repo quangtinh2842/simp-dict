@@ -1,0 +1,588 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FA77B9E72F31FEE700FBA9FD /* simp_dictApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA77B9E62F31FEE700FBA9FD /* simp_dictApp.swift */; };
+		FA77B9E92F31FEE700FBA9FD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA77B9E82F31FEE700FBA9FD /* ContentView.swift */; };
+		FA77B9EB2F31FEEA00FBA9FD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA77B9EA2F31FEEA00FBA9FD /* Assets.xcassets */; };
+		FA77B9EE2F31FEEA00FBA9FD /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA77B9ED2F31FEEA00FBA9FD /* Preview Assets.xcassets */; };
+		FA77B9F82F31FEEA00FBA9FD /* simp_dictTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA77B9F72F31FEEA00FBA9FD /* simp_dictTests.swift */; };
+		FA77BA022F31FEEA00FBA9FD /* simp_dictUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA77BA012F31FEEA00FBA9FD /* simp_dictUITests.swift */; };
+		FA77BA042F31FEEA00FBA9FD /* simp_dictUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA77BA032F31FEEA00FBA9FD /* simp_dictUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FA77B9F42F31FEEA00FBA9FD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA77B9DB2F31FEE700FBA9FD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA77B9E22F31FEE700FBA9FD;
+			remoteInfo = "simp-dict";
+		};
+		FA77B9FE2F31FEEA00FBA9FD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA77B9DB2F31FEE700FBA9FD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA77B9E22F31FEE700FBA9FD;
+			remoteInfo = "simp-dict";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FA77B9E32F31FEE700FBA9FD /* simp-dict.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "simp-dict.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA77B9E62F31FEE700FBA9FD /* simp_dictApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = simp_dictApp.swift; sourceTree = "<group>"; };
+		FA77B9E82F31FEE700FBA9FD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FA77B9EA2F31FEEA00FBA9FD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FA77B9ED2F31FEEA00FBA9FD /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		FA77B9F32F31FEEA00FBA9FD /* simp-dictTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "simp-dictTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA77B9F72F31FEEA00FBA9FD /* simp_dictTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = simp_dictTests.swift; sourceTree = "<group>"; };
+		FA77B9FD2F31FEEA00FBA9FD /* simp-dictUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "simp-dictUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA77BA012F31FEEA00FBA9FD /* simp_dictUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = simp_dictUITests.swift; sourceTree = "<group>"; };
+		FA77BA032F31FEEA00FBA9FD /* simp_dictUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = simp_dictUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FA77B9E02F31FEE700FBA9FD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA77B9F02F31FEEA00FBA9FD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA77B9FA2F31FEEA00FBA9FD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FA77B9DA2F31FEE700FBA9FD = {
+			isa = PBXGroup;
+			children = (
+				FA77B9E52F31FEE700FBA9FD /* simp-dict */,
+				FA77B9F62F31FEEA00FBA9FD /* simp-dictTests */,
+				FA77BA002F31FEEA00FBA9FD /* simp-dictUITests */,
+				FA77B9E42F31FEE700FBA9FD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FA77B9E42F31FEE700FBA9FD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FA77B9E32F31FEE700FBA9FD /* simp-dict.app */,
+				FA77B9F32F31FEEA00FBA9FD /* simp-dictTests.xctest */,
+				FA77B9FD2F31FEEA00FBA9FD /* simp-dictUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FA77B9E52F31FEE700FBA9FD /* simp-dict */ = {
+			isa = PBXGroup;
+			children = (
+				FA77B9E62F31FEE700FBA9FD /* simp_dictApp.swift */,
+				FA77B9E82F31FEE700FBA9FD /* ContentView.swift */,
+				FA77B9EA2F31FEEA00FBA9FD /* Assets.xcassets */,
+				FA77B9EC2F31FEEA00FBA9FD /* Preview Content */,
+			);
+			path = "simp-dict";
+			sourceTree = "<group>";
+		};
+		FA77B9EC2F31FEEA00FBA9FD /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				FA77B9ED2F31FEEA00FBA9FD /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		FA77B9F62F31FEEA00FBA9FD /* simp-dictTests */ = {
+			isa = PBXGroup;
+			children = (
+				FA77B9F72F31FEEA00FBA9FD /* simp_dictTests.swift */,
+			);
+			path = "simp-dictTests";
+			sourceTree = "<group>";
+		};
+		FA77BA002F31FEEA00FBA9FD /* simp-dictUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FA77BA012F31FEEA00FBA9FD /* simp_dictUITests.swift */,
+				FA77BA032F31FEEA00FBA9FD /* simp_dictUITestsLaunchTests.swift */,
+			);
+			path = "simp-dictUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FA77B9E22F31FEE700FBA9FD /* simp-dict */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA77BA072F31FEEA00FBA9FD /* Build configuration list for PBXNativeTarget "simp-dict" */;
+			buildPhases = (
+				FA77B9DF2F31FEE700FBA9FD /* Sources */,
+				FA77B9E02F31FEE700FBA9FD /* Frameworks */,
+				FA77B9E12F31FEE700FBA9FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "simp-dict";
+			productName = "simp-dict";
+			productReference = FA77B9E32F31FEE700FBA9FD /* simp-dict.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FA77B9F22F31FEEA00FBA9FD /* simp-dictTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA77BA0A2F31FEEA00FBA9FD /* Build configuration list for PBXNativeTarget "simp-dictTests" */;
+			buildPhases = (
+				FA77B9EF2F31FEEA00FBA9FD /* Sources */,
+				FA77B9F02F31FEEA00FBA9FD /* Frameworks */,
+				FA77B9F12F31FEEA00FBA9FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA77B9F52F31FEEA00FBA9FD /* PBXTargetDependency */,
+			);
+			name = "simp-dictTests";
+			productName = "simp-dictTests";
+			productReference = FA77B9F32F31FEEA00FBA9FD /* simp-dictTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FA77B9FC2F31FEEA00FBA9FD /* simp-dictUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA77BA0D2F31FEEA00FBA9FD /* Build configuration list for PBXNativeTarget "simp-dictUITests" */;
+			buildPhases = (
+				FA77B9F92F31FEEA00FBA9FD /* Sources */,
+				FA77B9FA2F31FEEA00FBA9FD /* Frameworks */,
+				FA77B9FB2F31FEEA00FBA9FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA77B9FF2F31FEEA00FBA9FD /* PBXTargetDependency */,
+			);
+			name = "simp-dictUITests";
+			productName = "simp-dictUITests";
+			productReference = FA77B9FD2F31FEEA00FBA9FD /* simp-dictUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FA77B9DB2F31FEE700FBA9FD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1400;
+				LastUpgradeCheck = 1400;
+				TargetAttributes = {
+					FA77B9E22F31FEE700FBA9FD = {
+						CreatedOnToolsVersion = 14.0.1;
+					};
+					FA77B9F22F31FEEA00FBA9FD = {
+						CreatedOnToolsVersion = 14.0.1;
+						TestTargetID = FA77B9E22F31FEE700FBA9FD;
+					};
+					FA77B9FC2F31FEEA00FBA9FD = {
+						CreatedOnToolsVersion = 14.0.1;
+						TestTargetID = FA77B9E22F31FEE700FBA9FD;
+					};
+				};
+			};
+			buildConfigurationList = FA77B9DE2F31FEE700FBA9FD /* Build configuration list for PBXProject "simp-dict" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FA77B9DA2F31FEE700FBA9FD;
+			productRefGroup = FA77B9E42F31FEE700FBA9FD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FA77B9E22F31FEE700FBA9FD /* simp-dict */,
+				FA77B9F22F31FEEA00FBA9FD /* simp-dictTests */,
+				FA77B9FC2F31FEEA00FBA9FD /* simp-dictUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA77B9E12F31FEE700FBA9FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA77B9EE2F31FEEA00FBA9FD /* Preview Assets.xcassets in Resources */,
+				FA77B9EB2F31FEEA00FBA9FD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA77B9F12F31FEEA00FBA9FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA77B9FB2F31FEEA00FBA9FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FA77B9DF2F31FEE700FBA9FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA77B9E92F31FEE700FBA9FD /* ContentView.swift in Sources */,
+				FA77B9E72F31FEE700FBA9FD /* simp_dictApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA77B9EF2F31FEEA00FBA9FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA77B9F82F31FEEA00FBA9FD /* simp_dictTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA77B9F92F31FEEA00FBA9FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA77BA022F31FEEA00FBA9FD /* simp_dictUITests.swift in Sources */,
+				FA77BA042F31FEEA00FBA9FD /* simp_dictUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FA77B9F52F31FEEA00FBA9FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA77B9E22F31FEE700FBA9FD /* simp-dict */;
+			targetProxy = FA77B9F42F31FEEA00FBA9FD /* PBXContainerItemProxy */;
+		};
+		FA77B9FF2F31FEEA00FBA9FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA77B9E22F31FEE700FBA9FD /* simp-dict */;
+			targetProxy = FA77B9FE2F31FEEA00FBA9FD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FA77BA052F31FEEA00FBA9FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FA77BA062F31FEEA00FBA9FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FA77BA082F31FEEA00FBA9FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"simp-dict/Preview Content\"";
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.simp-dict";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FA77BA092F31FEEA00FBA9FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"simp-dict/Preview Content\"";
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.simp-dict";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FA77BA0B2F31FEEA00FBA9FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.simp-dictTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/simp-dict.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/simp-dict";
+			};
+			name = Debug;
+		};
+		FA77BA0C2F31FEEA00FBA9FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.simp-dictTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/simp-dict.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/simp-dict";
+			};
+			name = Release;
+		};
+		FA77BA0E2F31FEEA00FBA9FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.simp-dictUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "simp-dict";
+			};
+			name = Debug;
+		};
+		FA77BA0F2F31FEEA00FBA9FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.simp-dictUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "simp-dict";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FA77B9DE2F31FEE700FBA9FD /* Build configuration list for PBXProject "simp-dict" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA77BA052F31FEEA00FBA9FD /* Debug */,
+				FA77BA062F31FEEA00FBA9FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA77BA072F31FEEA00FBA9FD /* Build configuration list for PBXNativeTarget "simp-dict" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA77BA082F31FEEA00FBA9FD /* Debug */,
+				FA77BA092F31FEEA00FBA9FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA77BA0A2F31FEEA00FBA9FD /* Build configuration list for PBXNativeTarget "simp-dictTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA77BA0B2F31FEEA00FBA9FD /* Debug */,
+				FA77BA0C2F31FEEA00FBA9FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA77BA0D2F31FEEA00FBA9FD /* Build configuration list for PBXNativeTarget "simp-dictUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA77BA0E2F31FEEA00FBA9FD /* Debug */,
+				FA77BA0F2F31FEEA00FBA9FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FA77B9DB2F31FEE700FBA9FD /* Project object */;
+}
