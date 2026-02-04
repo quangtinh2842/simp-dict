@@ -9,9 +9,9 @@ import SwiftUI
 
 @main
 struct simp_dictApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
+  var body: some Scene {
+    WindowGroup {
+      MainView()
     }
+  }
 }
